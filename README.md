@@ -27,12 +27,11 @@ there is one. Click Update; Hop installs it and comes back.
 
 ## What to tell Joshua
 
-When something goes wrong, send:
+Click **Send feedback** at the top right in Hop. Pick "Something broke", "I have an idea" or
+"I like this", write what happened, and click Send. You can add a picture of your screen.
+Without internet, Hop keeps the message and sends it later.
 
-- what you did, what you expected, what happened instead
-- a screenshot if the screen looked wrong
-- the log file: press Win+R, paste `%APPDATA%\stop-motion-app`, press Enter, and send
-  `log.txt`
+If Hop will not start, write to us at https://hop-stop-motion.pages.dev/#feedback
 
 Crashes are the obvious thing to report. Annoyances count too: "the buttons do nothing"
 was a real bug, found by a tester who said exactly that.
